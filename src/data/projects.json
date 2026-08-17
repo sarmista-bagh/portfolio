@@ -1,36 +1,34 @@
 [
-    {
-        "title" : "Blinkit",
-        "imageSrc" : "projects/project.png",
-        "description" : "A full-stack grocery delivery clone built using React, Node.js, Express, and MongoDB. Features user authentication, cart management, and responsive UI for seamless user experience.",
-        "skills" : ["react","NodeJs","ExpressJs","MongoDb"],
-        "demo" : "",
-        "source" : "https://github.com/sonirista/Blinkit-Full-Stack"
-    },
-    {
-        "title" : "Code Editor",
-        "imageSrc" : "projects/project.png",
-        "description" : "A browser-based code editor that supports HTML, CSS, and JavaScript. Allows users to write, preview, and test code in real-time with a clean and intuitive interface",
-        "skills" : ["HTML", "CSS","Javascript","react"],
-        "demo" : "",
-        "source" : "https://github.com/sonirista/Code-Editor"
-    },
-    
-    {
-        "title" : "Screen Recorder",
-        "imageSrc" : "projects/project.png",
-        "description" : "A simple yet effective screen recording web application built with React. Enables users to record their screen activities and download the recording in video format.",
-        "skills" : ["HTML", "CSS","Javascript","react"],
-        "demo" : "",
-        "source" : "https://github.com/sonirista/screen-recorder"
-    },
-    {
-        "title" : "Screen Capture",
-        "imageSrc" : "projects/project.png",
-        "description" : "A React-based utility that allows users to take high-quality screenshots of their screen directly from the browser with customizable capture settings.",
-        "skills" : ["HTML", "CSS","Javascript","react"],
-        "demo" : "",
-        "source" : "https://github.com/sonirista/Screen-Capture"
-    }
+  {
+    "title": "Food Delivery Application (Swiggy Clone)",
+    "imageSrc": "projects/project.png",
+    "description": "A full-stack food delivery application inspired by Swiggy, built using React.js, Node.js, Express.js, PostgreSQL, and Tailwind CSS. Features secure user authentication, restaurant browsing, shopping cart, order management, an admin dashboard, and a responsive user interface for a seamless ordering experience.",
+    "skills": [
+      "React.js",
+      "Tailwind CSS",
+      "Redux",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL"
+    ],
+    "demo": "",
+    "source": "https://github.com/sarmista/Food Delivery Application"
+  },
+  {
+    "title": "User Data Management Application",
+    "imageSrc":  "projects/project.png",
 
+    "description": "A full-stack CRUD application built using React.js, Node.js, Express.js, and MySQL for efficient user data management. Features secure RESTful APIs, form validation, real-time data updates, and a responsive interface for creating, viewing, updating, and deleting user records.",
+    "skills": [
+      "React.js",
+      "Bootstrap",
+      "Node.js",
+      "Express.js",
+      "MySQL",
+      "REST API"
+    ],
+    "demo": "",
+    "source": "https://github.com/ssrmista/user-management-app"
+  }
+ 
 ]
