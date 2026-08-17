@@ -2,14 +2,15 @@
   {
     "title": "Food Delivery Application (Swiggy Clone)",
     "imageSrc": "projects/project.png",
-    "description": "A full-stack food delivery application inspired by Swiggy, built using React.js, Node.js, Express.js, PostgreSQL, and Tailwind CSS. Features secure user authentication, restaurant browsing, shopping cart, order management, an admin dashboard, and a responsive user interface for a seamless ordering experience.",
+    "description": "A full-stack food delivery application inspired by Swiggy, built using React.js, Node.js, Express.js,  PostgreSQL , and Tailwind CSS. Features secure user authentication, restaurant browsing, shopping cart, order management, an admin dashboard, and a responsive user interface for a seamless ordering experience.",
     "skills": [
       "React.js",
       "Tailwind CSS",
       "Redux",
       "Node.js",
       "Express.js",
-      "PostgreSQL"
+       " PostgreSQL "
+     
     ],
     "demo": "",
     "source": "https://github.com/sarmista/Food Delivery Application"
@@ -18,13 +19,13 @@
     "title": "User Data Management Application",
     "imageSrc":  "projects/project.png",
 
-    "description": "A full-stack CRUD application built using React.js, Node.js, Express.js, and MySQL for efficient user data management. Features secure RESTful APIs, form validation, real-time data updates, and a responsive interface for creating, viewing, updating, and deleting user records.",
+    "description": "A full-stack CRUD application built using React.js, Node.js, Express.js, and MongoDB for efficient user data management. Features secure RESTful APIs, form validation, real-time data updates, and a responsive interface for creating, viewing, updating, and deleting user records.",
     "skills": [
       "React.js",
       "Bootstrap",
       "Node.js",
       "Express.js",
-      "MySQL",
+      "MongoDB",
       "REST API"
     ],
     "demo": "",
